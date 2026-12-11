@@ -1,0 +1,8 @@
+Retrieval-Augmented Generation (RAG) is an architectural pattern that combines information retrieval with large language model generation. Instead of answering solely from static training weights, a RAG pipeline searches an external knowledge base at inference time and injects the retrieved passages into the prompt.
+
+The RAG pipeline consists of three distinct stages:
+1. Indexing (offline): Raw documents are loaded, cleaned, split into semantically coherent chunks, converted into dense vector embeddings, and stored alongside metadata in a vector database.
+2. Retrieval (online): The user's incoming query is embedded into the same vector space, compared against stored chunk embeddings, optionally filtered by metadata or reranked by a cross-encoder or LLM judge, and narrowed to the top-k passages.
+3. Generation (online): The retrieved chunks are formatted with source labels (such as [Source 1]) and context window budgets, combined with the user question, and sent to a language model to synthesize a grounded, cited answer.
+
+RAG reduces hallucinations on private, recent, or domain-specific knowledge because the model cites explicit source passages rather than guessing from memory.

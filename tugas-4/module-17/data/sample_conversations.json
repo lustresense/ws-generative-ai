@@ -1,0 +1,20 @@
+{
+  "conversation_turns": [
+    {
+      "user": "Hi! I am Alice Chen, an ML engineer at DataFlow AI.",
+      "assistant": "Nice to meet you, Alice! What are you building at DataFlow AI?"
+    },
+    {
+      "user": "We are building a private enterprise RAG assistant using ChromaDB locally and Weaviate in staging.",
+      "assistant": "That sounds great. ChromaDB is ideal for fast local iteration, while Weaviate adds native hybrid BM25 and vector search."
+    },
+    {
+      "user": "For embeddings we use gemini-embedding-2, and we chunk technical PDFs at 400 characters with 50 overlap.",
+      "assistant": "Recursive chunking around 400 characters with 50-character overlap preserves paragraph and sentence boundaries nicely for RAG."
+    },
+    {
+      "user": "Can you remind me what stack choices we settled on?",
+      "assistant": "You are using ChromaDB locally, Weaviate in staging, gemini-embedding-2 for embeddings, and 400-character recursive chunks with 50 overlap."
+    }
+  ]
+}

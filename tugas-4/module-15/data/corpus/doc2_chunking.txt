@@ -1,0 +1,8 @@
+Chunking is one of the highest-leverage design decisions in a RAG indexing pipeline. Splitting documents poorly separates questions from answers or breaks sentences mid-thought, causing retrieval failures regardless of embedding model quality.
+
+Common chunking strategies include fixed-size chunking, recursive character splitting, and sentence-aware chunking:
+- Fixed-size chunking splits documents into equal-length segments, typically 256 to 1024 characters or tokens, with 10 to 20 percent overlap between adjacent chunks. Overlap preserves context across chunk boundaries so facts near split points are not lost.
+- Recursive character splitting tries natural separators in hierarchical order: paragraphs (double newline), lines, sentence endings, and finally words or characters. This preserves semantic coherence far better than naive fixed slicing.
+- Sentence-aware chunking groups complete sentences (often 3 to 6 sentences per chunk with 1 sentence of overlap) so every chunk remains readable on its own.
+
+Rules of thumb: use 256 to 512 tokens for dense technical documentation, 128 to 256 tokens for short Q&A pairs, and maintain 10 to 15 percent overlap across consecutive chunks.

@@ -1,0 +1,173 @@
+{
+  "timestamp": "2026-12-10T18:26:29.990905",
+  "version": "1.0.0",
+  "ready": true,
+  "summary": {
+    "PASS": 5,
+    "FAIL": 0,
+    "WARN": 0,
+    "SKIP": 15
+  },
+  "checks": [
+    {
+      "id": "INF-001",
+      "category": "Infrastructure",
+      "name": "Local Server Binding",
+      "status": "PASS",
+      "details": "Validation passed",
+      "remediation": ""
+    },
+    {
+      "id": "INF-002",
+      "category": "Infrastructure",
+      "name": "Resource Limits",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "DEP-001",
+      "category": "Dependencies",
+      "name": "Vector DB Connection",
+      "status": "PASS",
+      "details": "Validation passed",
+      "remediation": ""
+    },
+    {
+      "id": "DEP-002",
+      "category": "Dependencies",
+      "name": "LLM API Access",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "DEP-003",
+      "category": "Dependencies",
+      "name": "Embedding API",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "SEC-001",
+      "category": "Security",
+      "name": "API Authentication",
+      "status": "PASS",
+      "details": "Validation passed",
+      "remediation": ""
+    },
+    {
+      "id": "SEC-002",
+      "category": "Security",
+      "name": "Rate Limiting",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "SEC-003",
+      "category": "Security",
+      "name": "Input Validation",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "SEC-004",
+      "category": "Security",
+      "name": "Secrets Management",
+      "status": "PASS",
+      "details": "Validation passed",
+      "remediation": ""
+    },
+    {
+      "id": "SEC-005",
+      "category": "Security",
+      "name": "CORS Policy",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "REL-001",
+      "category": "Reliability",
+      "name": "Health Endpoints",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "REL-002",
+      "category": "Reliability",
+      "name": "Retry & Timeouts",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "REL-003",
+      "category": "Reliability",
+      "name": "Graceful Shutdown",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "OBS-001",
+      "category": "Observability",
+      "name": "Structured Logging",
+      "status": "PASS",
+      "details": "Validation passed",
+      "remediation": ""
+    },
+    {
+      "id": "OBS-002",
+      "category": "Observability",
+      "name": "Metrics Exposition",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "OBS-003",
+      "category": "Observability",
+      "name": "Request Tracing",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "EVAL-001",
+      "category": "Evaluation",
+      "name": "Regression Suite",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "EVAL-002",
+      "category": "Evaluation",
+      "name": "LLM Judge",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "EVAL-003",
+      "category": "Evaluation",
+      "name": "Hallucination Monitor",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    },
+    {
+      "id": "EVAL-004",
+      "category": "Evaluation",
+      "name": "Cost Attribution",
+      "status": "SKIP",
+      "details": "Manual verification required",
+      "remediation": ""
+    }
+  ]
+}

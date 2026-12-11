@@ -1,0 +1,16 @@
+Retrieval-Augmented Generation (RAG) is a technique that enhances large language models by retrieving relevant information from an external knowledge base before generating a response.
+
+The core idea is simple: instead of relying solely on the model's parametric knowledge (what it learned during training), RAG fetches relevant documents and provides them as context to the model.
+
+The RAG pipeline consists of three main stages:
+1. Indexing - documents are loaded, split into chunks, converted to vector embeddings using an embedding model, and stored in a vector database.
+2. Retrieval - the user's query is embedded and the vector database is searched for the most similar chunks.
+3. Generation - the retrieved chunks are formatted into a prompt along with the original query, and a language model generates the final answer.
+
+Chunking is a critical design decision in RAG. Fixed-size chunking splits documents into equal-length segments, typically 256-1024 tokens, with some overlap (e.g., 10-20%) to preserve context across boundaries. It's simple and fast but can split mid-sentence or mid-paragraph.
+
+Recursive character chunking tries to split at natural boundaries like paragraphs, then sentences, then words. This preserves semantic coherence better than fixed-size chunking. Sentence-aware chunking uses NLP to split at sentence boundaries, preserving complete semantic units.
+
+Vector databases like ChromaDB, Pinecone, and Weaviate store embeddings and support similarity search with metadata filtering. ChromaDB is popular for local development due to its simplicity and persistent storage option.
+
+Evaluation of RAG systems involves metrics like faithfulness (does the answer match the sources?), answer relevance (does it answer the question?), and context recall (were the right chunks retrieved?). LLM-as-judge is a common evaluation approach.

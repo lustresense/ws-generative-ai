@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What are the three stages of RAG?",
+    "relevant_sources": ["doc1_rag_basics.txt"],
+    "ground_truth": "The three stages are indexing, retrieval, and generation."
+  },
+  {
+    "question": "What chunking strategies exist?",
+    "relevant_sources": ["doc2_chunking.txt"],
+    "ground_truth": "Fixed-size chunking, recursive character splitting, and sentence-aware chunking."
+  },
+  {
+    "question": "Which vector databases are mentioned?",
+    "relevant_sources": ["doc3_vectordb.txt"],
+    "ground_truth": "ChromaDB, Pinecone, and Weaviate."
+  },
+  {
+    "question": "What embedding model does OpenAI offer?",
+    "relevant_sources": ["doc4_embeddings.txt"],
+    "ground_truth": "OpenAI offers text-embedding-3-small which produces 1536-dimensional vectors."
+  },
+  {
+    "question": "What is faithfulness in RAG evaluation?",
+    "relevant_sources": ["doc5_evaluation.txt"],
+    "ground_truth": "Faithfulness measures whether every claim in the generated answer is supported by the retrieved contexts."
+  },
+  {
+    "question": "What is the typical chunk size range?",
+    "relevant_sources": ["doc2_chunking.txt"],
+    "ground_truth": "Typically 256 to 1024 characters or tokens, with 256-512 tokens for dense technical text."
+  },
+  {
+    "question": "Which vector DB supports hybrid search?",
+    "relevant_sources": ["doc3_vectordb.txt"],
+    "ground_truth": "Weaviate natively supports hybrid search combining BM25 and dense vector similarity."
+  },
+  {
+    "question": "How many dimensions in text-embedding-3-small?",
+    "relevant_sources": ["doc4_embeddings.txt"],
+    "ground_truth": "text-embedding-3-small produces 1536-dimensional vectors."
+  },
+  {
+    "question": "What does context recall measure?",
+    "relevant_sources": ["doc5_evaluation.txt"],
+    "ground_truth": "Context recall measures whether the retrieved context contains the information needed to answer."
+  },
+  {
+    "question": "What is the purpose of overlap in chunking?",
+    "relevant_sources": ["doc2_chunking.txt"],
+    "ground_truth": "Overlap preserves context across chunk boundaries so facts near split points are not lost."
+  }
+]

@@ -1,0 +1,7 @@
+Embedding models convert variable-length text passages into fixed-dimensional dense numerical vectors so semantic similarity can be measured mathematically. Texts with similar meaning lie close together in vector space even when they use different surface words.
+
+For example, OpenAI's text-embedding-3-small model produces 1536-dimensional vectors, whereas Google's gemini-embedding-2 produces 3072-dimensional vectors through an OpenAI-compatible embeddings endpoint. Always ensure the indexing pipeline and query retriever use the exact same embedding model and vector dimension, or similarity search will fail.
+
+Cosine similarity measures the cosine of the angle between two vectors, ranging from -1 to 1 (or 0 to 1 when mapped from ChromaDB's cosine distance via 1 - distance / 2). When vectors are L2-normalized to unit length, dot product equals cosine similarity.
+
+To maximize indexing throughput and stay within API rate limits, send texts in batches—such as 100 texts per embedding API call—and sort returned embeddings by response item index.

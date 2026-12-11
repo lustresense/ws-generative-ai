@@ -1,0 +1,22 @@
+[
+  {"id": "TC01", "question": "What are the three stages of RAG?", "relevant_sources": ["doc1_rag_basics.txt"], "category": "factual"},
+  {"id": "TC02", "question": "What chunking strategies exist?", "relevant_sources": ["doc2_chunking.txt"], "category": "factual"},
+  {"id": "TC03", "question": "Which vector databases are mentioned?", "relevant_sources": ["doc3_vectordb.txt"], "category": "factual"},
+  {"id": "TC04", "question": "What embedding model does OpenAI offer?", "relevant_sources": ["doc4_embeddings.txt"], "category": "factual"},
+  {"id": "TC05", "question": "What is faithfulness in RAG evaluation?", "relevant_sources": ["doc5_evaluation.txt"], "category": "factual"},
+  {"id": "TC06", "question": "What is the typical chunk size range?", "relevant_sources": ["doc2_chunking.txt"], "category": "factual"},
+  {"id": "TC07", "question": "Which vector DB supports hybrid search?", "relevant_sources": ["doc3_vectordb.txt"], "category": "factual"},
+  {"id": "TC08", "question": "How many dimensions in text-embedding-3-small?", "relevant_sources": ["doc4_embeddings.txt"], "category": "factual"},
+  {"id": "TC09", "question": "What does context recall measure?", "relevant_sources": ["doc5_evaluation.txt"], "category": "factual"},
+  {"id": "TC10", "question": "What is the purpose of overlap in chunking?", "relevant_sources": ["doc2_chunking.txt"], "category": "factual"},
+  {"id": "TC11", "question": "Compare fixed-size and recursive chunking", "relevant_sources": ["doc2_chunking.txt"], "category": "comparative"},
+  {"id": "TC12", "question": "Difference between ChromaDB and Pinecone", "relevant_sources": ["doc3_vectordb.txt"], "category": "comparative"},
+  {"id": "TC13", "question": "How do embeddings relate to vector search?", "relevant_sources": ["doc3_vectordb.txt", "doc4_embeddings.txt"], "category": "multi-hop"},
+  {"id": "TC14", "question": "Why is chunking important for RAG?", "relevant_sources": ["doc1_rag_basics.txt", "doc2_chunking.txt"], "category": "multi-hop"},
+  {"id": "TC15", "question": "What makes a good vector database for RAG?", "relevant_sources": ["doc3_vectordb.txt"], "category": "factual"},
+  {"id": "TC16", "question": "Explain the indexing stage of RAG", "relevant_sources": ["doc1_rag_basics.txt"], "category": "factual"},
+  {"id": "TC17", "question": "How does retrieval work in RAG?", "relevant_sources": ["doc1_rag_basics.txt"], "category": "factual"},
+  {"id": "TC18", "question": "What evaluation metrics are used for RAG?", "relevant_sources": ["doc5_evaluation.txt"], "category": "factual"},
+  {"id": "TC19", "question": "Compare all three chunking strategies", "relevant_sources": ["doc2_chunking.txt"], "category": "comparative"},
+  {"id": "TC20", "question": "How do faithfulness and answer relevance differ?", "relevant_sources": ["doc5_evaluation.txt"], "category": "comparative"}
+]

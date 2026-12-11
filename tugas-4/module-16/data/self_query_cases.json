@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What does doc1_rag_basics.txt say about the three stages of RAG?",
+    "expected_filters": {"source": {"$eq": "doc1_rag_basics.txt"}}
+  },
+  {
+    "question": "Find information about chunking in doc2_chunking.txt",
+    "expected_filters": {"source": {"$eq": "doc2_chunking.txt"}}
+  },
+  {
+    "question": "Show me content from doc3_vectordb.txt and doc4_embeddings.txt",
+    "expected_filters": {"source": {"$in": ["doc3_vectordb.txt", "doc4_embeddings.txt"]}}
+  },
+  {
+    "question": "What is on page 1 of doc1_rag_basics.txt?",
+    "expected_filters": {"source": {"$eq": "doc1_rag_basics.txt"}, "page": {"$eq": 1}}
+  },
+  {
+    "question": "Show me page 2 of doc2_chunking.txt",
+    "expected_filters": {"source": {"$eq": "doc2_chunking.txt"}, "page": {"$eq": 2}}
+  },
+  {
+    "question": "What is in chunk 0 of doc1_rag_basics.txt?",
+    "expected_filters": {"source": {"$eq": "doc1_rag_basics.txt"}, "chunk_index": {"$eq": 0}}
+  },
+  {
+    "question": "Show me chunks with chunk index less than 3 in doc3_vectordb.txt",
+    "expected_filters": {"source": {"$eq": "doc3_vectordb.txt"}, "chunk_index": {"$lt": 3}}
+  },
+  {
+    "question": "Find beginner tutorials about vector databases",
+    "expected_filters": {"category": {"$eq": "tutorial"}, "difficulty": {"$eq": "beginner"}}
+  },
+  {
+    "question": "Show advanced benchmark articles on hybrid search",
+    "expected_filters": {"category": {"$eq": "benchmark"}, "difficulty": {"$eq": "advanced"}}
+  },
+  {
+    "question": "Intermediate reference guide for embedding models",
+    "expected_filters": {"category": {"$eq": "reference"}, "difficulty": {"$eq": "intermediate"}}
+  },
+  {
+    "question": "Page 1 chunk 0 of doc1_rag_basics.txt in tutorial category",
+    "expected_filters": {"source": {"$eq": "doc1_rag_basics.txt"}, "page": {"$eq": 1}, "chunk_index": {"$eq": 0}, "category": {"$eq": "tutorial"}}
+  },
+  {
+    "question": "What are the three stages of RAG?",
+    "expected_filters": {}
+  },
+  {
+    "question": "How does recursive chunking work?",
+    "expected_filters": {}
+  },
+  {
+    "question": "Explain cosine similarity for embeddings",
+    "expected_filters": {}
+  },
+  {
+    "question": "What is faithfulness in RAG evaluation?",
+    "expected_filters": {}
+  }
+]

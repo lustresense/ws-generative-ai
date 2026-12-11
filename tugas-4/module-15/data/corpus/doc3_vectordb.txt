@@ -1,0 +1,8 @@
+Vector databases store high-dimensional dense embeddings alongside raw chunk text and structured metadata, enabling fast approximate nearest-neighbor similarity search with metadata pre-filtering.
+
+Popular vector databases for RAG include ChromaDB, Pinecone, and Weaviate:
+- ChromaDB is widely favored for local development and prototyping because it runs embedded in Python with zero external services and supports persistent local disk storage via PersistentClient. Collections can use cosine distance space (hnsw:space = cosine) and filter with operators like $eq, $in, $gt, and $and.
+- Pinecone provides a fully managed, serverless cloud vector database designed for low-latency production workloads, automatic scaling, and namespace isolation.
+- Weaviate is an open-source vector search engine that natively supports hybrid search combining BM25 keyword matching with dense vector similarity, as well as GraphQL queries and multi-tenancy.
+
+When choosing a vector database, consider deployment model (local embedded vs managed cloud), hybrid keyword+vector support, metadata filtering expressiveness, and operational cost.

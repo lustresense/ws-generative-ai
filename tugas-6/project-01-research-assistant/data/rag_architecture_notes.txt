@@ -1,0 +1,13 @@
+Retrieval-Augmented Generation (RAG) Architecture Notes
+
+1. Core Concept
+Retrieval-Augmented Generation (RAG) grounds large language model responses in external, verifiable documents rather than relying solely on parametric model weights. At query time, a retriever locates the most relevant document passages and injects them into the prompt context so the generator can synthesize a cited answer.
+
+2. Document Ingestion and Chunking
+Production RAG pipelines prefer paragraph-aware chunking with overlap over naive fixed-character splitting. Preserving paragraph boundaries keeps related claims intact, while an overlap window of roughly 10-15 percent prevents important context from being severed across adjacent chunks. Each chunk carries metadata including source filename, page number, chunk index, and character offsets.
+
+3. Vector Indexing and Similarity Search
+Each chunk is converted into a dense embedding vector and stored in a persistent vector database such as ChromaDB using cosine distance. At query time, the question is embedded with the same model, and cosine similarity is computed as 1.0 - (distance / 2.0) when Chroma returns cosine distances in [0, 2]. Metadata filters restrict search to specific sources, and minimum similarity thresholds reduce irrelevant context noise.
+
+4. Grounded Generation and Citations
+System instructions instruct the language model to rely strictly on provided source excerpts and emit inline [Source N] markers after factual claims. A post-processing citation parser extracts referenced [Source N] indices to build a transparent bibliography showing filenames, page numbers, and relevance scores.

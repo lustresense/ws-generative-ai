@@ -1,0 +1,8 @@
+Evaluating a RAG system requires measuring both retrieval quality and generation quality separately so engineers know whether failures stem from missing context or LLM hallucination.
+
+Core RAG evaluation metrics include:
+- Retrieval Precision@k and Context Recall: Precision@k measures the fraction of top-k retrieved chunks that are relevant, while Context Recall measures whether the retrieved context contains all information required to support the ground-truth answer.
+- Faithfulness: Measures whether every claim in the generated answer is strictly supported by the retrieved source chunks rather than fabricated from training data (no hallucination).
+- Answer Relevance: Measures how directly and completely the generated answer addresses the user's original question.
+
+LLM-as-judge is a practical approach for automating faithfulness, answer relevance, and context recall scoring using structured JSON rubrics (e.g., 0-10 scales normalized to 0.0-1.0). Logging per-question scores and aggregate means to CSV dashboards tracks improvements across chunking, HyDE, and hybrid retrieval experiments.
